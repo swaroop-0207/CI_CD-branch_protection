@@ -14,4 +14,4 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Run Validation Script
-        run: bash scripts/check.sh
+        run: bash scripts/Check.sh
